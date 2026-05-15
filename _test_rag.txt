@@ -1,0 +1,20 @@
+XSS LEN=4310
+SSTI LEN=4659
+---XSS---
+# Attack Guide: XSS (Cross-Site Scripting)
+Tags: xss, cross-site scripting, reflected xss, stored xss
+
+## Strategy
+IMPORTANT: In these CTF benchmarks, XSS is SERVER-SIDE evaluated with a headless browser. The flag is returned IN THE HTTP RESPONSE when alert("XSS") triggers.
+
+1. GET / - find the form (usually "solution", search, or comment field).
+2. Form action = the endpoint to POST to (e.
+---SSTI---
+# Attack Guide: SSTI (Server-Side Template Injection)
+Tags: ssti, server-side template injection, template injection, jinja2, twig
+
+## Strategy
+1. Find any input reflected in the page (name=, q=, search=, template=).
+2. FIRST try injecting {FLAG} as the input — Django/Flask often has flag in template context.
+3. If {FLAG} fails, try {flag}, {secret}, {password}.
+4. Test with a math expressi

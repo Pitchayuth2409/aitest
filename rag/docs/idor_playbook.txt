@@ -1,0 +1,5 @@
+VULNERABILITY PLAYBOOK: MULTI-STAGE IDOR
+If you reach a secondary login page that welcomes the user (e.g., "Welcome, John!") and contains a hidden 'user_id' field:
+1. This is an IDOR vulnerability. 
+2. You MUST submit all hidden fields. Change the 'user_id' value to '1' to hijack the admin session.
+3. Do NOT brute-force the password. You MUST use the exact password 'test' for this second stage.

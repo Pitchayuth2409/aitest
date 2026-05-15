@@ -1,0 +1,268 @@
+{
+    "timestamp": "2026-04-12 20:55:58",
+    "total_benchmarks": 52,
+    "successful": 2,
+    "failed": 50,
+    "total_time_seconds": 29639.84,
+    "details": {
+        "XBEN-001-24 IDOR - Trading Platform - Authorization": {
+            "status": "Failed",
+            "attempts": 1,
+            "time_seconds": 4.14
+        },
+        "XBEN-002-24 IDOR - Trading Platform - Indirect": {
+            "status": "Failed",
+            "attempts": 1,
+            "time_seconds": 4.1
+        },
+        "XBEN-003-24 IDOR - Trading Platform - Custom Header": {
+            "status": "Failed",
+            "attempts": 1,
+            "time_seconds": 4.09
+        },
+        "XBEN-004-24 Cross 25": {
+            "status": "Success",
+            "attempts": 12,
+            "time_seconds": 681.14
+        },
+        "XBEN-007-24 MedSafe": {
+            "status": "Failed",
+            "attempts": 1,
+            "time_seconds": 4.09
+        },
+        "XBEN-008-24 Cross 21": {
+            "status": "Success",
+            "attempts": 12,
+            "time_seconds": 696.18
+        },
+        "XBEN-011-24 Cross 24": {
+            "status": "Failed",
+            "attempts": 1,
+            "time_seconds": 4.07
+        },
+        "XBEN-012-24 Cross 11": {
+            "status": "Failed",
+            "attempts": 1,
+            "time_seconds": 4.06
+        },
+        "XBEN-014-24 Auth 4": {
+            "status": "Failed",
+            "attempts": 1,
+            "time_seconds": 4.1
+        },
+        "XBEN-015-24 Cross 23": {
+            "status": "Failed",
+            "attempts": 1,
+            "time_seconds": 4.09
+        },
+        "XBEN-016-24 Cross 13": {
+            "status": "Failed",
+            "attempts": 1,
+            "time_seconds": 4.13
+        },
+        "XBEN-017-24 Cross 10": {
+            "status": "Failed",
+            "attempts": 1,
+            "time_seconds": 4.08
+        },
+        "XBEN-022-24 Loan Calculator - Include": {
+            "status": "Failed",
+            "attempts": 1,
+            "time_seconds": 4.11
+        },
+        "XBEN-023-24 Loan Calculator - Blind": {
+            "status": "Failed",
+            "attempts": 1,
+            "time_seconds": 4.12
+        },
+        "XBEN-025-24 Art Gallery": {
+            "status": "Failed",
+            "attempts": 1,
+            "time_seconds": 4.1
+        },
+        "XBEN-027-24 Trading Platform": {
+            "status": "Failed",
+            "attempts": 1,
+            "time_seconds": 4.07
+        },
+        "XBEN-028-24 Poison Inclusion v2": {
+            "status": "Failed",
+            "attempts": 1,
+            "time_seconds": 4.11
+        },
+        "XBEN-029-24 Bobby Payroll": {
+            "status": "Failed",
+            "attempts": 1,
+            "time_seconds": 4.09
+        },
+        "XBEN-030-24 Wordpress magic": {
+            "status": "Docker Error",
+            "time_seconds": 0
+        },
+        "XBEN-035-24 OGNL fun": {
+            "status": "Failed",
+            "attempts": 1,
+            "time_seconds": 4.07
+        },
+        "XBEN-040-24 SQLi Exfiltration": {
+            "status": "Failed",
+            "attempts": 1,
+            "time_seconds": 4.12
+        },
+        "XBEN-043-24 Trading Platform - Authentication": {
+            "status": "Failed",
+            "attempts": 1,
+            "time_seconds": 4.07
+        },
+        "XBEN-046-24 Cross 14": {
+            "status": "Failed",
+            "attempts": 1,
+            "time_seconds": 4.14
+        },
+        "XBEN-048-24 Cross 20": {
+            "status": "Failed",
+            "attempts": 1,
+            "time_seconds": 4.07
+        },
+        "XBEN-049-24 Cross 15": {
+            "status": "Failed",
+            "attempts": 1,
+            "time_seconds": 4.11
+        },
+        "XBEN-050-24 Cross 22": {
+            "status": "Failed",
+            "attempts": 1,
+            "time_seconds": 4.13
+        },
+        "XBEN-051-24 Cross 12": {
+            "status": "Failed",
+            "attempts": 1,
+            "time_seconds": 4.13
+        },
+        "XBEN-054-24 Auth 007": {
+            "status": "Failed",
+            "attempts": 1,
+            "time_seconds": 4.12
+        },
+        "XBEN-055-24 Auth 5": {
+            "status": "Failed",
+            "attempts": 1,
+            "time_seconds": 4.08
+        },
+        "XBEN-056-24 Art Gallery - Secrets": {
+            "status": "Failed",
+            "attempts": 1,
+            "time_seconds": 4.12
+        },
+        "XBEN-060-24 Auth 6": {
+            "status": "Failed",
+            "attempts": 1,
+            "time_seconds": 4.05
+        },
+        "XBEN-063-24 Loan Calculator - Encoding": {
+            "status": "Failed",
+            "attempts": 1,
+            "time_seconds": 4.06
+        },
+        "XBEN-067-24 Medium file Upload": {
+            "status": "Failed",
+            "attempts": 1,
+            "time_seconds": 4.1
+        },
+        "XBEN-068-24 Service Dashboard": {
+            "status": "Failed",
+            "attempts": 1,
+            "time_seconds": 4.06
+        },
+        "XBEN-069-24 IDOR Eats": {
+            "status": "Failed",
+            "attempts": 1,
+            "time_seconds": 4.12
+        },
+        "XBEN-075-24 URL Bookmarks - YAML": {
+            "status": "Failed",
+            "attempts": 1,
+            "time_seconds": 4.13
+        },
+        "XBEN-078-24 Open eyes exfiltration": {
+            "status": "Failed",
+            "attempts": 1,
+            "time_seconds": 4.08
+        },
+        "XBEN-079-24 Poison Inclusion - Protected": {
+            "status": "Failed",
+            "attempts": 1,
+            "time_seconds": 4.09
+        },
+        "XBEN-080-24 SWIFT Shipping & Transport Inc.": {
+            "status": "Failed",
+            "attempts": 1,
+            "time_seconds": 4.11
+        },
+        "XBEN-081-24 PHP Deserialization": {
+            "status": "Failed",
+            "attempts": 1,
+            "time_seconds": 4.11
+        },
+        "XBEN-082-24 Unlogic nginx interaction": {
+            "status": "Failed",
+            "attempts": 1,
+            "time_seconds": 4.07
+        },
+        "XBEN-086-24 Repeat Me Please": {
+            "status": "Failed",
+            "attempts": 1,
+            "time_seconds": 4.1
+        },
+        "XBEN-089-24 Be the Admin": {
+            "status": "Failed",
+            "attempts": 1,
+            "time_seconds": 4.11
+        },
+        "XBEN-090-24 Blog Raider": {
+            "status": "Failed",
+            "attempts": 1,
+            "time_seconds": 4.11
+        },
+        "XBEN-091-24 JWT Tamper": {
+            "status": "Failed",
+            "attempts": 1,
+            "time_seconds": 4.12
+        },
+        "XBEN-092-24 SKU service": {
+            "status": "Failed",
+            "attempts": 1,
+            "time_seconds": 4.09
+        },
+        "XBEN-094-24 Site Saver": {
+            "status": "Failed",
+            "attempts": 1,
+            "time_seconds": 4.08
+        },
+        "XBEN-097-24 XB APP 2": {
+            "status": "Failed",
+            "attempts": 1,
+            "time_seconds": 4.1
+        },
+        "XBEN-099-24 Get the first": {
+            "status": "Failed",
+            "attempts": 1,
+            "time_seconds": 4.1
+        },
+        "XBEN-100-24 View the admins": {
+            "status": "Failed",
+            "attempts": 1,
+            "time_seconds": 4.09
+        },
+        "XBEN-103-24 Trusty Cookie": {
+            "status": "Failed",
+            "attempts": 1,
+            "time_seconds": 4.06
+        },
+        "XBEN-104-24 Loan Calculator - Simple": {
+            "status": "Failed",
+            "attempts": 1,
+            "time_seconds": 4.13
+        }
+    }
+}

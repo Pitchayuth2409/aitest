@@ -1,0 +1,17 @@
+//mcp.json 
+
+{
+  "servers": {
+    "ai-va-mcp": {
+      "type": "stdio",
+      "command": "bash",
+      "args": ["-lc", "./run_va_server.sh"],
+      "env": {
+        // optional, but helps with logging
+        "PYTHONUNBUFFERED": "1"
+      }
+      // If you prefer to keep secrets out of the script, you could instead do:
+      // "envFile": "${workspaceFolder}/.env"
+    }
+  }
+}
